@@ -159,18 +159,15 @@ behaviors:
     summary_freq: 10000
 ```
 ### Output:
-```
-##Before Traning
+
+###Before Training
 
 <img width="333" height="207" alt="image" src="https://github.com/user-attachments/assets/11f950e5-42a0-4c52-8225-5d2118054e44" />
 
 
-##After Traning
+###After Training
 
 <img width="277" height="188" alt="image" src="https://github.com/user-attachments/assets/68b61fa7-8f84-4ed9-bd87-e5be6ef36dfc" />
-
-```
-
 
 
 ### Result:
