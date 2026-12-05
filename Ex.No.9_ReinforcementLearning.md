@@ -3,22 +3,9 @@
 ### REGISTER NUMBER : 
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
-### Installation Required 
-```
-1.Check sytem have python 3.10.0  ( if any higher version then uninstall and install python3.10.0)
-2. Open commandprompt and Create and activate Python virtualenv by
-     python -m venv venv 
-     venv\Scripts\activate
-3. install the packages 
-   pip install numpy==1.23.5 scipy==1.10.1 h5py==3.8.0 protobuf==3.20.*
-4. install ML agents by 
-   pip install mlagents==0.28.0
-5. install torch by 
-  pip install torch torchvision torchaudio
-6. Check mlagent version and check all the main options that you can use when launching the Python trainer by 
-pip show mlagents 
-mlagents-learn --help
-```
+### Equipments Required:
+Hardware – PCs
+Anaconda – Python 3.7 Installation / Jupyter notebook
 ### Algorithm:
 ```
 1.Create a new 3D Unity project
