@@ -43,9 +43,10 @@ public class PlayerController : MonoBehaviour
     }
 }
 ```
-```
+
 Program 2: UIManager.cs
 using UnityEngine;
+```
 using TMPro;
 
 public class UIManager : MonoBehaviour
