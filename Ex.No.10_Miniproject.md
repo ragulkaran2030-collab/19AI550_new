@@ -1,4 +1,4 @@
-# Ex.No: 10  Implementation of 2D/3D game -------------------
+# Ex.No: 10  Implementation of 2D/3D game 
 ### DATE: 8-12-2026                                                                        
 ### REGISTER NUMBER : 212225040171
 ### AIM: 
